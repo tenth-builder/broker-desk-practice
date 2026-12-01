@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Conditions Checklist (practice file)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; max-width: 900px; margin: 24px auto; padding: 0 16px; color: #222; }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  p.sub { margin-top: 0; color: #555; }
+  table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+  th, td { border: 1px solid #999; padding: 8px; text-align: left; vertical-align: top; }
+  th { background: #eee; }
+  td.tick { width: 50px; text-align: center; }
+  input[type=checkbox] { width: 22px; height: 22px; }
+  input[type=text] { width: 100%; box-sizing: border-box; padding: 6px; font-size: 14px; }
+  .note { display: block; margin-top: 4px; font-size: 12px; color: #555; }
+  .foot { margin-top: 20px; font-style: italic; }
+  @media print { body { margin: 0; } }
+</style>
+</head>
+<body>
+<h1>Northbridge Trust: conditional approval checklist</h1>
+<p class="sub">Practice file (fictional). Nothing on this page is saved: print it before you close it.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Done</th>
+      <th>Condition</th>
+      <th>Who provides it</th>
+      <th>Due date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="tick"><input type="checkbox" aria-label="Condition 1 done"></td>
+      <td>1. Pay stub for each borrower, dated within 30 days of the application.</td>
+      <td><input type="text" value="Each borrower" aria-label="Condition 1 who provides it"></td>
+      <td><input type="text" aria-label="Condition 1 due date" placeholder="type a date"></td>
+    </tr>
+    <tr>
+      <td class="tick"><input type="checkbox" aria-label="Condition 2 done"></td>
+      <td>2. Gift letter from Priya's parents, confirming the $40,000 is a gift with no repayment, plus proof the funds are in the borrowers' account 15 days before closing.</td>
+      <td><input type="text" value="Priya's parents" aria-label="Condition 2 who provides it"></td>
+      <td><input type="text" aria-label="Condition 2 due date" placeholder="type a date"></td>
+    </tr>
+    <tr>
+      <td class="tick"><input type="checkbox" aria-label="Condition 3 done"></td>
+      <td>3. Appraisal of the property, satisfactory to the lender, at the borrowers' cost.</td>
+      <td><input type="text" aria-label="Condition 3 who provides it"></td>
+      <td><input type="text" aria-label="Condition 3 due date" placeholder="type a date"></td>
+    </tr>
+    <tr>
+      <td class="tick"><input type="checkbox" aria-label="Condition 4 done"></td>
+      <td>4. Rate held for 90 days from the approval date.</td>
+      <td><input type="text" aria-label="Condition 4 who provides it"></td>
+      <td><input type="text" aria-label="Condition 4 due date" placeholder="type a date"></td>
+    </tr>
+    <tr>
+      <td class="tick"><input type="checkbox" aria-label="Condition 5 done"></td>
+      <td>5. All conditions to be met and the subject removal date of 5 March to hold.</td>
+      <td><input type="text" aria-label="Condition 5 who provides it"></td>
+      <td><input type="text" aria-label="Condition 5 due date" placeholder="type a date"></td>
+    </tr>
+  </tbody>
+</table>
+
+<p class="foot">This is a conditional approval. It is not a guarantee of funding.</p>
+</body>
+</html>
